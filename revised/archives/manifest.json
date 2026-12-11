@@ -1,0 +1,37 @@
+[
+  {
+    "file": "dataset_tables.zip",
+    "bytes": 2726411,
+    "sha256": "a5ec4a3ffaaf372d0bb3b7eb6a792dee10bd4ded1d7a9d0516d83ba565e72db9"
+  },
+  {
+    "file": "C01_40_10.zip",
+    "bytes": 3354517,
+    "sha256": "e6136a6b23bad4c1b8650dded512cf390443a16eeaee5485b34c43d7d583e9be"
+  },
+  {
+    "file": "C02_40_12.zip",
+    "bytes": 3650243,
+    "sha256": "491fc496be2cb1fcfba6d5bdb630a4180a2bed1f2be909a05cd0b54124f8d047"
+  },
+  {
+    "file": "C03_40_14.zip",
+    "bytes": 3685390,
+    "sha256": "f19624272851bc0465dee85ae8d567d324c3250e75dc239332699a5ad5656d46"
+  },
+  {
+    "file": "C04_62p5_11.zip",
+    "bytes": 3059054,
+    "sha256": "68784c3fd9fdbc18c185304ceed177b3e768cbdd2f6ae53ca2eeb3a180e4e312"
+  },
+  {
+    "file": "C05_65_11.zip",
+    "bytes": 4076837,
+    "sha256": "9a50439c47fd849d1d9ee223e3c9eeb0f84cd276b71876448d1bc8f424b0278c"
+  },
+  {
+    "file": "C06_67p5_11.zip",
+    "bytes": 4338256,
+    "sha256": "244b917466075869cc14de4344f0c6770341dc5a3303fc2b80368debb06432af"
+  }
+]

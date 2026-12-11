@@ -1,0 +1,185 @@
+{
+  "format": "original PyTorch checkpoints split into binary parts without conversion",
+  "models": [
+    {
+      "name": "center_frequency_full",
+      "filename": "center_frequency_full.pt",
+      "bytes": 113396382,
+      "sha256": "663e517709e11253b20381c15d62fcf54586be79ac962afa91e67656cc1c9e0b",
+      "model": "boundary-enhanced ConvNeXt-Tiny",
+      "dataset_samples": 4516,
+      "partition": {
+        "train": 3161,
+        "validation": 677,
+        "test": 678
+      },
+      "validation": {
+        "r2": 0.9886411915235512,
+        "mae_hz": 592.1561778757385,
+        "rmse_hz": 1633.7720598146693
+      },
+      "parts": [
+        {
+          "file": "parts/center_frequency_full.pt.part001",
+          "bytes": 8388608,
+          "sha256": "238c3f17e5e58575bf9946ccf5504ef28962f72d3959ae212c80cd762a17a1b2"
+        },
+        {
+          "file": "parts/center_frequency_full.pt.part002",
+          "bytes": 8388608,
+          "sha256": "c9937022e42626e5dee12c8ee7bbfe5f851c0f10d016aa6a41e4d9436e6c5e1f"
+        },
+        {
+          "file": "parts/center_frequency_full.pt.part003",
+          "bytes": 8388608,
+          "sha256": "b17b4a6dd706de001bc005045a25b71b6fe59bdbcb542a0ddcce703d439bc4fe"
+        },
+        {
+          "file": "parts/center_frequency_full.pt.part004",
+          "bytes": 8388608,
+          "sha256": "e285c2997f3711580cdf85c3e0b96a48180abca95da980ff852f5bb1888f872b"
+        },
+        {
+          "file": "parts/center_frequency_full.pt.part005",
+          "bytes": 8388608,
+          "sha256": "c4bfaad72306fb2eb98ab991404a53ee9653f91990c2b9be49e53d00a41e7d51"
+        },
+        {
+          "file": "parts/center_frequency_full.pt.part006",
+          "bytes": 8388608,
+          "sha256": "26587aaf20bc5b5437ab7a1f724ff7ca89b6aa262ce68dd273fe113b653d7871"
+        },
+        {
+          "file": "parts/center_frequency_full.pt.part007",
+          "bytes": 8388608,
+          "sha256": "c92c5e71c88cfb985533704dd003f4fa04df180c2f3bda840cdd0aeb0d189d89"
+        },
+        {
+          "file": "parts/center_frequency_full.pt.part008",
+          "bytes": 8388608,
+          "sha256": "6ae611f11210e35dae29360eeb59232e692c4b2f98ac78bd471909b08cf5c345"
+        },
+        {
+          "file": "parts/center_frequency_full.pt.part009",
+          "bytes": 8388608,
+          "sha256": "6ae4761b99d92ecd1fb1c8aaa9c06adae75cc2b928a428b420f9e358839fcc56"
+        },
+        {
+          "file": "parts/center_frequency_full.pt.part010",
+          "bytes": 8388608,
+          "sha256": "5db0a173d3e11b6182533579ee906c4298e40e72859c7b34b795326f7187ec33"
+        },
+        {
+          "file": "parts/center_frequency_full.pt.part011",
+          "bytes": 8388608,
+          "sha256": "b34e44efdfcaba2627f5645cd9ef042db1938d2e671230b5f24de13ba0a262ee"
+        },
+        {
+          "file": "parts/center_frequency_full.pt.part012",
+          "bytes": 8388608,
+          "sha256": "4a4255cfe094a3e21c01ffb28feee85191d6c77621b7e13a2482092b975d6c44"
+        },
+        {
+          "file": "parts/center_frequency_full.pt.part013",
+          "bytes": 8388608,
+          "sha256": "bd2ac050e8ab54e202a601d743356b3d50e74765a4b06465dedb56a60cfb660f"
+        },
+        {
+          "file": "parts/center_frequency_full.pt.part014",
+          "bytes": 4344478,
+          "sha256": "f7093e8cf8ce01b0c152249512ec81ff7b0aec44a8a2a6907a1a2bcbdd9a1665"
+        }
+      ]
+    },
+    {
+      "name": "bandgap_width_full",
+      "filename": "bandgap_width_full.pt",
+      "bytes": 113396318,
+      "sha256": "b0dd965c8ca5cbd8e51942a9693027ad6911bf443da9fc6b8153c403d39e2e0c",
+      "model": "boundary-enhanced ConvNeXt-Tiny",
+      "dataset_samples": 4516,
+      "partition": {
+        "train": 3161,
+        "validation": 677,
+        "test": 678
+      },
+      "validation": {
+        "r2": 0.9478644268749853,
+        "mae_hz": 851.8933282173191,
+        "rmse_hz": 3020.7601151465688
+      },
+      "parts": [
+        {
+          "file": "parts/bandgap_width_full.pt.part001",
+          "bytes": 8388608,
+          "sha256": "efe3fa3fcdabf128d3e45152be093407f2a1f0444cf61a1617720e29f16c4f3f"
+        },
+        {
+          "file": "parts/bandgap_width_full.pt.part002",
+          "bytes": 8388608,
+          "sha256": "eb2a3dca5ec3ec60b577ca22a3a29fb514c98fc9bd350e21a56f896027376fb0"
+        },
+        {
+          "file": "parts/bandgap_width_full.pt.part003",
+          "bytes": 8388608,
+          "sha256": "55eb1ed74b132fb0f5557eb93226aa5f3326d55f6fa57ef92714c81b044284cf"
+        },
+        {
+          "file": "parts/bandgap_width_full.pt.part004",
+          "bytes": 8388608,
+          "sha256": "a8253eca6e3a7b3a1294034c509d598510ba94564e2259dca21a07cda3d9ec15"
+        },
+        {
+          "file": "parts/bandgap_width_full.pt.part005",
+          "bytes": 8388608,
+          "sha256": "333c3bc32173a3c9c106870fc4c83274058a336f1f1dcf520c405fb9b50b23ad"
+        },
+        {
+          "file": "parts/bandgap_width_full.pt.part006",
+          "bytes": 8388608,
+          "sha256": "fd1abb2f69d6607b4ec3ae7a05c6aee5938ff90fc49b56df400fd4b802e6e38a"
+        },
+        {
+          "file": "parts/bandgap_width_full.pt.part007",
+          "bytes": 8388608,
+          "sha256": "fe3fb411af0cf4b12b7feb1ae9f39b2703924e2ff6ec168b6d16c9ec77a21d4c"
+        },
+        {
+          "file": "parts/bandgap_width_full.pt.part008",
+          "bytes": 8388608,
+          "sha256": "3d8885f0c1ccf31308d6f00e91cd251db5b829b5258766da6882548590fc6ed1"
+        },
+        {
+          "file": "parts/bandgap_width_full.pt.part009",
+          "bytes": 8388608,
+          "sha256": "af8f44cf1dae1a5a0d7eeede30a37007356d4aae345bc6b075b96ac3fe5c1216"
+        },
+        {
+          "file": "parts/bandgap_width_full.pt.part010",
+          "bytes": 8388608,
+          "sha256": "71635ded5d84faefb73526b1ffd4be3dac4865bfe3c239185ca797f2360beb7b"
+        },
+        {
+          "file": "parts/bandgap_width_full.pt.part011",
+          "bytes": 8388608,
+          "sha256": "f93a29875c23ed526de1fb933aa16aa3d976d786cbfe085986ab348d12c96ddb"
+        },
+        {
+          "file": "parts/bandgap_width_full.pt.part012",
+          "bytes": 8388608,
+          "sha256": "635f7607edf17fefcfcca6acfd9aaf52a9644333e3e64c545a6b53efb1447ff5"
+        },
+        {
+          "file": "parts/bandgap_width_full.pt.part013",
+          "bytes": 8388608,
+          "sha256": "47e636b6d97736369b0c3f1cf9081b819cbb690e52299b62868ccda79b66249b"
+        },
+        {
+          "file": "parts/bandgap_width_full.pt.part014",
+          "bytes": 4344414,
+          "sha256": "8afe53d67f9466c26b4522849d525d853fb0a5fa0e0cbdf512d54ab130157b26"
+        }
+      ]
+    }
+  ]
+}

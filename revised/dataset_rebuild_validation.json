@@ -1,0 +1,44 @@
+{
+  "verified_files": [
+    {
+      "file": "first_gap_gt1000_retrain_20261114\\first_gap_width_gt1000_hz.csv",
+      "sha256": "8d77c37aafebab728566b34b961ada448cf824aa7bda34aa738b0f6e2647bf6b",
+      "identical_to_reference": true
+    },
+    {
+      "file": "first_gap_gt1000_retrain_20261114\\first_gap_training_compat.csv",
+      "sha256": "61d7fe1dc29a621d6089a1a2c76dcdda9e78327e09faf0fe0f4b4e82d6bdd956",
+      "identical_to_reference": true
+    },
+    {
+      "file": "first_gap_gt1000_retrain_20261114\\split_seed42.csv",
+      "sha256": "d16308e61d13b804cd5eb3b59a8f412dc96e339c02dc8dec906593fcb55c6a05",
+      "identical_to_reference": true
+    },
+    {
+      "file": "feasibility_corrected_20261116\\small_2000_total\\selected_2000_compat.csv",
+      "sha256": "75d74827b9cb4b37e093378e96b7afa3090f8b243627e662ad449032d0d715c5",
+      "identical_to_reference": true
+    },
+    {
+      "file": "feasibility_corrected_20261116\\small_2000_total\\split_manifest.csv",
+      "sha256": "16a7b91984db777b4cc1e394e279c234908577594f2340e7d2dd59e294a1e29c",
+      "identical_to_reference": true
+    }
+  ],
+  "first_positive_gap_structures": 4947,
+  "width_gt_1000_hz_structures": 4516,
+  "full_split": {
+    "train": 3161,
+    "validation": 677,
+    "test": 678
+  },
+  "subset_split": {
+    "train": 1400,
+    "validation": 300,
+    "test": 300
+  },
+  "fem_rerun": false,
+  "parameter_rows_checked": 13706,
+  "parameter_digest": "5abcc27ab6b7ad6bfd9ecbb8c354db1863dac4e2183c26711c39408bc06f6ac9"
+}

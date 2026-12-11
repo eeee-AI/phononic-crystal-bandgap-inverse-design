@@ -1,7 +1,4 @@
-numpy>=1.24
-matplotlib>=3.7
-Pillow>=9.5
-torch>=2.2
-torchvision>=0.17
-scipy>=1.10
-gmsh>=4.11
+numpy
+matplotlib
+Pillow
+gmsh
