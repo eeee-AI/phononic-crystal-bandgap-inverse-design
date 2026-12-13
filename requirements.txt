@@ -2,3 +2,7 @@ numpy
 matplotlib
 Pillow
 gmsh
+torch
+torchvision
+scipy
+shapely

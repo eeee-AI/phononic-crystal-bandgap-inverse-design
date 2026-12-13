@@ -180,6 +180,44 @@
           "sha256": "8afe53d67f9466c26b4522849d525d853fb0a5fa0e0cbdf512d54ab130157b26"
         }
       ]
+    },
+    {
+      "name": "geometry_validity_filter",
+      "filename": "geometry_filter_cbam.pth",
+      "bytes": 45154220,
+      "sha256": "a2e928eb207018a0999c1aaa3baee0bee642b77595c9cbac4d5df21d2c4c01f3",
+      "parts": [
+        {
+          "file": "parts/geometry_filter_cbam.pth.part001",
+          "bytes": 8388608,
+          "sha256": "f40cfa6d97fdfb934f0f8d89209bf2cffd4225b114b41dba1e77c6be9eff2b8e"
+        },
+        {
+          "file": "parts/geometry_filter_cbam.pth.part002",
+          "bytes": 8388608,
+          "sha256": "d8209ad980418a045766e89ef8a81a52d17d55acb2c96b41d9f639536b6188ca"
+        },
+        {
+          "file": "parts/geometry_filter_cbam.pth.part003",
+          "bytes": 8388608,
+          "sha256": "740c608ce202582f2e4d043869cff54cc733fdffd9b90cd4fcde78b8529b5900"
+        },
+        {
+          "file": "parts/geometry_filter_cbam.pth.part004",
+          "bytes": 8388608,
+          "sha256": "f54a9484359ba1dccc8bfc34666f2124abee489f85592d6e427ee3613d1d53ed"
+        },
+        {
+          "file": "parts/geometry_filter_cbam.pth.part005",
+          "bytes": 8388608,
+          "sha256": "7386613dfe785d233f9a78dc3aebe2079d9bcd55585a06a99fd4b0613cdf7f29"
+        },
+        {
+          "file": "parts/geometry_filter_cbam.pth.part006",
+          "bytes": 3211180,
+          "sha256": "3a4e4afbadc18746f0578e9c4ca0ea5bf70a3cf27963ecb0f6a131d60aaec6bc"
+        }
+      ]
     }
   ]
 }
